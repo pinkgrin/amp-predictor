@@ -19,7 +19,7 @@ The demo is a [Gradio](https://www.gradio.app/) web app that takes a peptide seq
 
 **Screenshots of the working demo**
 
-| Antimicrobial peptide (magainin 2) | Non-AMP (insulin B-chain) | Invalid input |
+| Antimicrobial peptide | Non-AMP | Invalid input |
 |---|---|---|
 | ![AMP prediction](screenshots/demo_amp.png) | ![Non-AMP prediction](screenshots/demo_non_amp.png) | ![Error message](screenshots/demo_error.png) |
 
