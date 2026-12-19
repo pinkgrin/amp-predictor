@@ -9,6 +9,7 @@ Built as an MSc Biotechnology assignment by Ananya Deo.
 | | Link |
 |---|---|
 | **Code** (this repository) | https://github.com/pinkgrin/amp-predictor |
+| **Open in Colab** | [View notebook](https://colab.research.google.com/github/pinkgrin/amp-predictor/blob/main/AMP_Predictor_Prototype.ipynb) |
 
 ## Working demo (input -> prediction)
 
