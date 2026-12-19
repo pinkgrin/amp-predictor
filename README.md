@@ -108,5 +108,5 @@ Then open the local address that Gradio prints.
 - Veltri D, Kamath U, Shehu A. (2018) Deep learning improves antimicrobial peptide recognition. *Bioinformatics* 34:2740-2747.
 - Zasloff M. (2002) Antimicrobial peptides of multicellular organisms. *Nature* 415:389-395.
 
-*This is a student prototype for educational purposes. Predictions are not experimental evidence of antimicrobial activity.*
+*This is a student prototype for educational purposes.*
 
