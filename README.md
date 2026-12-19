@@ -4,7 +4,7 @@ Biological AI assignment – antimicrobial peptide prediction prototype
 
 A simple machine-learning prototype that predicts whether a short peptide (5-50 amino acids) is an **antimicrobial peptide** from its sequence alone.
 
-Built as an MSc Biotechnology assignment (Semester I, Batch 2026-2028) by Ananya.
+Built as an MSc Biotechnology assignment by Ananya Deo.
 
 | | Link |
 |---|---|
