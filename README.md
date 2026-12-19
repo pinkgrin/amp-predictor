@@ -9,13 +9,12 @@ Built as an MSc Biotechnology assignment by Ananya Deo.
 | | Link |
 |---|---|
 | **Code** (this repository) | https://github.com/pinkgrin/amp-predictor |
-| **Run the notebook and demo in Colab** | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pinkgrin/amp-predictor/blob/main/AMP_Predictor_Prototype.ipynb) |
 
 ## Working demo (input -> prediction)
 
 The demo is a [Gradio](https://www.gradio.app/) web app that takes a peptide sequence and returns the probability that it is an antimicrobial peptide, together with its physicochemical descriptors.
 
-**To run it:** click the "Open In Colab" badge, choose *Runtime -> Run all*, and wait for the last cell. It prints a public link of the form `https://xxxx.gradio.live`; open it and paste a sequence. The link is temporary and works only while the Colab session is running.
+**Demo documentation:** The screenshots below show the prediction interface, example outputs and input validation.
 
 **Screenshots of the working demo**
 
